@@ -48,15 +48,13 @@ dompet-keuangan-wasm/
 
 ## Deploy ke Vercel (Gratis & 100% Statis)
 
-Karena hasil kompilasi WebAssembly sudah tersedia di `ui/pkg/`, Anda dapat langsung men-deploy repo ini ke **Vercel** tanpa memerlukan toolchain Rust di server build:
+Karena hasil kompilasi WebAssembly sudah tersedia di `ui/pkg/` dan konfigurasi [vercel.json](./vercel.json) sudah disiapkan (`outputDirectory: "ui"`, `framework: null`, serta header MIME `application/wasm`), Anda bisa langsung deploy 1-klik ke **Vercel** tanpa setup apa pun:
 
-1. Buka [Vercel Dashboard](https://vercel.com/new) dan impor repository GitHub **`dompet-keuangan-wasm`**.
-2. Pada bagian **Configure Project**, atur:
-   - **Framework Preset**: `Other`
-   - **Root Directory**: `ui`
-   - **Build Command**: *(kosongkan / Override off)*
-   - **Output Directory**: *(biarkan default `.`)*
-3. Klik **Deploy**.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/import?s=https://github.com/kristianNatalis/dompet-keuangan-wasm)
+
+Atau secara manual:
+1. Buka `https://vercel.com/new/import?s=https://github.com/kristianNatalis/dompet-keuangan-wasm`.
+2. Klik **Deploy** (tidak perlu mengubah *Root Directory* atau *Build Command*).
 
 ---
 
